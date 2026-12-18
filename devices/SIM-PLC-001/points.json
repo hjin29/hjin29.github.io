@@ -1,0 +1,53 @@
+{
+  "device_id": "SIM-PLC-001",
+  "points": [
+    {
+      "point_code": "motor_temp",
+      "point_name": "电机温度",
+      "unit": "℃",
+      "alarm_high": 85
+    },
+    {
+      "point_code": "pressure",
+      "point_name": "压力",
+      "unit": "MPa",
+      "alarm_high": 0.9
+    },
+    {
+      "point_code": "vibration",
+      "point_name": "振动",
+      "unit": "mm/s",
+      "alarm_high": 7.1
+    },
+    {
+      "point_code": "spindle_speed",
+      "point_name": "主轴转速",
+      "unit": "rpm",
+      "alarm_high": 3000
+    },
+    {
+      "point_code": "feed_speed",
+      "point_name": "进给速度",
+      "unit": "mm/min",
+      "alarm_high": 2000
+    },
+    {
+      "point_code": "status",
+      "point_name": "设备状态",
+      "unit": "",
+      "alarm_high": null
+    },
+    {
+      "point_code": "alarm_code",
+      "point_name": "报警码",
+      "unit": "",
+      "alarm_high": null
+    },
+    {
+      "point_code": "output_count",
+      "point_name": "产量计数",
+      "unit": "件",
+      "alarm_high": null
+    }
+  ]
+}

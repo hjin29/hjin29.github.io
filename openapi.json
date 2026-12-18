@@ -1,0 +1,81 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "ISE工业协议连接器工具",
+    "version": "0.1.0",
+    "description": "南向采集PLC/串口/Modbus等工业协议，北向供ISE连接器工具管理注册调用。公网验证版为模拟设备数据（静态只读，无控制接口）。"
+  },
+  "servers": [
+    {
+      "url": "https://hjin29.github.io"
+    }
+  ],
+  "paths": {
+    "/health.json": {
+      "get": {
+        "operationId": "health",
+        "summary": "连接器健康检查",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/devices.json": {
+      "get": {
+        "operationId": "list_devices",
+        "summary": "列出已接入设备",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/devices/SIM-PLC-001/latest.json": {
+      "get": {
+        "operationId": "device_latest",
+        "summary": "查询模拟设备全部点位最新值",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/devices/SIM-PLC-001/points.json": {
+      "get": {
+        "operationId": "device_points",
+        "summary": "查询模拟设备点表",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/devices/SIM-PLC-001/history.json": {
+      "get": {
+        "operationId": "device_history",
+        "summary": "查询模拟设备历史采样",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/alarms.json": {
+      "get": {
+        "operationId": "list_alarms",
+        "summary": "查询报警记录",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  }
+}
