@@ -5,6 +5,12 @@
       "device_name": "模拟PLC设备",
       "protocol": "Modbus TCP/RTU, Socket, MC 3E, SECS/GEM, OPC UA",
       "status": "online"
+    },
+    {
+      "device_id": "BONDER-001",
+      "device_name": "Hesse键合机(模拟)",
+      "protocol": "SECS/GEM HSMS",
+      "status": "online"
     }
   ]
 }

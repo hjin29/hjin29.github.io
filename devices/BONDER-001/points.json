@@ -1,0 +1,46 @@
+{
+  "device_id": "BONDER-001",
+  "points": [
+    {
+      "name": "ControlState",
+      "label": "ControlState"
+    },
+    {
+      "name": "ProcessState",
+      "label": "ProcessState"
+    },
+    {
+      "name": "EquipmentIndependent_ram_total_bad_units",
+      "label": "EquipmentIndependent_ram_total_bad_units"
+    },
+    {
+      "name": "EquipmentIndependent_ram_total_good_units",
+      "label": "EquipmentIndependent_ram_total_good_units"
+    },
+    {
+      "name": "EquipmentIndependent_ram_total_uph",
+      "label": "EquipmentIndependent_ram_total_uph"
+    },
+    {
+      "name": "EquipmentIndependent_ram_total_uph_yield",
+      "label": "EquipmentIndependent_ram_total_uph_yield"
+    },
+    {
+      "name": "EquipmentIndependent_ram_total_yield",
+      "label": "EquipmentIndependent_ram_total_yield"
+    },
+    {
+      "name": "EquipmentIndependent_ram_shift_bad_units",
+      "label": "EquipmentIndependent_ram_shift_bad_units"
+    },
+    {
+      "name": "EquipmentIndependent_ram_shift_good_units",
+      "label": "EquipmentIndependent_ram_shift_good_units"
+    },
+    {
+      "name": "EquipmentIndependent_ram_shift_uph",
+      "label": "EquipmentIndependent_ram_shift_uph"
+    }
+  ],
+  "note": "361 vars discoverable via S1F11; key points shown"
+}

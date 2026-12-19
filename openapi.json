@@ -76,6 +76,39 @@
           }
         }
       }
+    },
+    "/devices/BONDER-001/latest.json": {
+      "get": {
+        "operationId": "bonder_latest",
+        "summary": "查询键合机最新值",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/devices/BONDER-001/points.json": {
+      "get": {
+        "operationId": "bonder_points",
+        "summary": "查询键合机点表",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/devices/BONDER-001/history.json": {
+      "get": {
+        "operationId": "bonder_history",
+        "summary": "查询键合机历史采样",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
     }
   }
 }

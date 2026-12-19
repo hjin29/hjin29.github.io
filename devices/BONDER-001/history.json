@@ -1,0 +1,305 @@
+{
+  "device_id": "BONDER-001",
+  "samples": [
+    {
+      "ts": "2026-12-19T03:19:30Z",
+      "point": "ControlState",
+      "value": 4.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:30Z",
+      "point": "ProcessState",
+      "value": 68.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:30Z",
+      "point": "EquipmentIndependent_ram_total_bad_units",
+      "value": 0.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:30Z",
+      "point": "EquipmentIndependent_ram_total_good_units",
+      "value": 4.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:30Z",
+      "point": "EquipmentIndependent_ram_total_uph",
+      "value": 1440.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:30Z",
+      "point": "EquipmentIndependent_ram_total_uph_yield",
+      "value": 0.998,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:30Z",
+      "point": "EquipmentIndependent_ram_total_yield",
+      "value": 0.998,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:30Z",
+      "point": "EquipmentIndependent_ram_shift_bad_units",
+      "value": 0.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:30Z",
+      "point": "EquipmentIndependent_ram_shift_good_units",
+      "value": 4.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:30Z",
+      "point": "EquipmentIndependent_ram_shift_uph",
+      "value": 1440.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:30Z",
+      "point": "event_5100",
+      "value": 1.0,
+      "unit": "event"
+    },
+    {
+      "ts": "2026-12-19T03:19:30Z",
+      "point": "event_5101",
+      "value": 1.0,
+      "unit": "event"
+    },
+    {
+      "ts": "2026-12-19T03:19:29Z",
+      "point": "ControlState",
+      "value": 4.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:29Z",
+      "point": "ProcessState",
+      "value": 68.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:29Z",
+      "point": "EquipmentIndependent_ram_total_bad_units",
+      "value": 0.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:29Z",
+      "point": "EquipmentIndependent_ram_total_good_units",
+      "value": 4.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:29Z",
+      "point": "EquipmentIndependent_ram_total_uph",
+      "value": 1440.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:29Z",
+      "point": "EquipmentIndependent_ram_total_uph_yield",
+      "value": 0.998,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:29Z",
+      "point": "EquipmentIndependent_ram_total_yield",
+      "value": 0.998,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:29Z",
+      "point": "EquipmentIndependent_ram_shift_bad_units",
+      "value": 0.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:29Z",
+      "point": "EquipmentIndependent_ram_shift_good_units",
+      "value": 4.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:29Z",
+      "point": "EquipmentIndependent_ram_shift_uph",
+      "value": 1440.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:28Z",
+      "point": "ControlState",
+      "value": 4.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:28Z",
+      "point": "ProcessState",
+      "value": 68.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:28Z",
+      "point": "EquipmentIndependent_ram_total_bad_units",
+      "value": 0.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:28Z",
+      "point": "EquipmentIndependent_ram_total_good_units",
+      "value": 3.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:28Z",
+      "point": "EquipmentIndependent_ram_total_uph",
+      "value": 1440.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:28Z",
+      "point": "EquipmentIndependent_ram_total_uph_yield",
+      "value": 0.998,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:28Z",
+      "point": "EquipmentIndependent_ram_total_yield",
+      "value": 0.998,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:28Z",
+      "point": "EquipmentIndependent_ram_shift_bad_units",
+      "value": 0.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:28Z",
+      "point": "EquipmentIndependent_ram_shift_good_units",
+      "value": 3.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:28Z",
+      "point": "EquipmentIndependent_ram_shift_uph",
+      "value": 1440.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:28Z",
+      "point": "event_5100",
+      "value": 1.0,
+      "unit": "event"
+    },
+    {
+      "ts": "2026-12-19T03:19:28Z",
+      "point": "event_5101",
+      "value": 1.0,
+      "unit": "event"
+    },
+    {
+      "ts": "2026-12-19T03:19:26Z",
+      "point": "ControlState",
+      "value": 4.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:26Z",
+      "point": "ProcessState",
+      "value": 68.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:26Z",
+      "point": "EquipmentIndependent_ram_total_bad_units",
+      "value": 0.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:26Z",
+      "point": "EquipmentIndependent_ram_total_good_units",
+      "value": 3.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:26Z",
+      "point": "EquipmentIndependent_ram_total_uph",
+      "value": 1440.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:26Z",
+      "point": "EquipmentIndependent_ram_total_uph_yield",
+      "value": 0.998,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:26Z",
+      "point": "EquipmentIndependent_ram_total_yield",
+      "value": 0.998,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:26Z",
+      "point": "EquipmentIndependent_ram_shift_bad_units",
+      "value": 0.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:26Z",
+      "point": "EquipmentIndependent_ram_shift_good_units",
+      "value": 3.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:26Z",
+      "point": "EquipmentIndependent_ram_shift_uph",
+      "value": 1440.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:25Z",
+      "point": "ControlState",
+      "value": 4.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:25Z",
+      "point": "ProcessState",
+      "value": 68.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:25Z",
+      "point": "EquipmentIndependent_ram_total_bad_units",
+      "value": 0.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:25Z",
+      "point": "EquipmentIndependent_ram_total_good_units",
+      "value": 2.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:25Z",
+      "point": "EquipmentIndependent_ram_total_uph",
+      "value": 1440.0,
+      "unit": ""
+    },
+    {
+      "ts": "2026-12-19T03:19:25Z",
+      "point": "EquipmentIndependent_ram_total_uph_yield",
+      "value": 0.998,
+      "unit": ""
+    }
+  ]
+}
